@@ -1,0 +1,14 @@
+# THCrap and Game files
+Thcrap/
+th09/
+*.exe
+*.dll
+*.dat
+*.ini
+*.cfg
+*.log
+*.txt
+!README.md
+!repo.js
+!patch.js
+!th19_controls/
