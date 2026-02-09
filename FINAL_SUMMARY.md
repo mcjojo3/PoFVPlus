@@ -20,9 +20,6 @@ The project is being put on hold. While the hook locations were accurately ident
     - **Instruction Chopping**: Previous 2-5 byte hooks caused illegal instruction crashes.
     - **Boot Crashes**: Suspected interference with game initialization sequences or third-party patches like Vpatch.
 
-## Last Known Working State
-The patch has been restored to a **blank state** in the THCrap repository. The game should launch normally with original controls.
-
 ## Future Recommendations
 - Investigate the specific initialization phase where the DLL is loaded to ensure no invalid pointer access occurs before the game window is fully created.
 - Consider a "Late Hook" strategy that only applies the binhacks after the title screen has loaded.
