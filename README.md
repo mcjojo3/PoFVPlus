@@ -1,6 +1,6 @@
-# PoFVPlus - Enhanced Phantasmagoria of Flower View
+# PoFVPlus - Enhanced Phantasmagoria of Flower View (Broken!)
 
-This repository contains THCrap patches for Touhou 9: Phantasmagoria of Flower View.
+This repository contains THCrap patches for Touhou 9: Phantasmagoria of Flower View. The project is currently on hold, refer to the FINAL_SUMMARY.md file for more details.
 
 ## Patches
 
