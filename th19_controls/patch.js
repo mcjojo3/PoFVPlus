@@ -1,7 +1,5 @@
 {
-    "id": "th19_controls",
+    "dependencies": ["nmlgc/base_tsa"],
         "title": "Touhou 19 style controls (Z=Autofire, X=Charge, C=Bomb)",
-            "dependencies": [
-                "nmlgc/base_tsa"
-            ]
+            "ignore": ["vpatch_th09.dll"]
 }

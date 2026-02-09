@@ -1,0 +1,8 @@
+LIBRARY PoFVPlus
+EXPORTS
+    thcrap_plugin_id
+    thcrap_plugin_name
+    thcrap_plugin_init
+    Probe1
+    Probe2
+    ProcessKeyboard
